@@ -1,27 +1,27 @@
-## 1. Portfolio
+## 1. Listings
 
-- Users can view all investments
-- Users can buy a holding
-- Users can sell a holding
-- Users can change amount owned of a holding
+- View all listings
+- Add a listing
+- Edit a listing
+- Delete a listing
 
-## 2. Wallet
+## 2. Tours
 
-- View all payment sources
-- Add a payment source
-- Edit a payment source
-- Delete a payment source
+- View all scheduled tours
+- Schedule a tour
+- Edit a tour
+- Delete a tour
 
-## 3. Stock comments
+## 3. Offers
 
-- Get all comments for a stock
-- Create a comment for a stock
-- Edit a comment for a stock
-- Delete a comment for a stock
+- View all offers
+- Add an offer
+- Edit an offer
+- Remove an offer
 
-## 4. Watchlist
+## 4. Favorites
 
-- View all stocks currently on watchlist
-- Add stock to watchlist
-- Remove stock from watchlist
+- View all favorite listings
+- Favorite a listing
+- Unfavorite a listing
 
