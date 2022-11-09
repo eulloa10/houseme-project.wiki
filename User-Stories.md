@@ -78,45 +78,46 @@
 - Cancel the tour
 
 
-## 3. Stock Comments
+## 3. Offers
 
 ### CREATE
 
-- As a logged in user, I would like to add a comment to the comments sections of a stock page
+- As a logged in user, I would like to place an offer on a listing
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button to select a stock
-- Enter my comment in the comments section of that stock page
+- Click an existing listing
+- Enter the amount of the offer I would like to place 
 
 ### READ
 
-- As a logged in user, I want to view all of the user comments for a given stock
+- As a logged in user, I want to view all of the offers I have placed
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button to select a stock
-- View all user comments when I navigate to the comments section for that stock
+- Click on my account
+- View all of the offers I have placed
 
 ### UPDATE
 
-- As a logged in user, I want to update a comment(s) left on a stock comments section
+- As a logged in user, I want to update the amount of an existing offer
 
 #### Acceptance Criteria: I should be able to...
 
-- Click on my comment
-- Edit the content of my comment
-- Save my changes
+- Click on my account
+- View all of my offers
+- Select an offer I would like to edit and change the offer amount
 
 
 ### DELETE
 
-- As a logged in user, I want to delete a comment I left on a stock comments section
+- As a logged in user, I want to delete an offer
 
 #### Acceptance Criteria: I should be able to...
 
-- Click on a comment I left
-- Click a button to delete that comment
+- Click on my account
+- View all of my offers 
+- Delete an offer I placed
 
 ## 4. Watchlist
 
