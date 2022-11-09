@@ -14,7 +14,7 @@
 
 ### CREATE
 
-- As a logged in user, I would to purchase shares of a stock
+- As a logged in user, I would like to purchase shares of a stock
 
 #### Acceptance Criteria: I should be able to...
 
@@ -32,26 +32,22 @@
 
 ### UPDATE
 
-- As an authorized owner, I want to update servers of mine so that I can correct any mistakes I've made.
+- As a logged in user, I want to update the number of shares I own
 
 #### Acceptance Criteria: I should be able to...
 
-- Right click server sidebar image to access server settings
-- Change my server's name
-- Receive error messages if I type too many characters
-- Change my server's image
-- Click a button to cancel the edit if needed and close the modal
-- Click a button that submits the updates when I'm ready
+- Click on one of my holdings
+- Add(Buy)/Delete(Sell) shares for that holding
+
 
 ### DELETE
 
-- As an authorized user, I want to be able to delete a server of mine
+- As a logged in user, I want to sell all shares for a specific holding
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button on the modal that will pop up a confirmation message before completely deleting the server
-- Cancel or confirm deletion
-- See my server disappear off the sidebar so that I know it's been deleted
-- Never see the server on the sidebar again
+- Click on a specific holding
+- Click a button to sell all shares that of that specific holding
+
 
 
