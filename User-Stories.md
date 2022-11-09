@@ -42,12 +42,12 @@
 
 ### DELETE
 
-- As a logged in user, I want to sell all shares for a specific holding
+- As a logged in user, I want to sell all shares of a specific holding
 
 #### Acceptance Criteria: I should be able to...
 
 - Click on a specific holding
-- Click a button to sell all shares that of that specific holding
+- Click a button to sell all shares of that specific holding
 
 
 
