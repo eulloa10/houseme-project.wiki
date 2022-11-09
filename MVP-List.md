@@ -19,9 +19,9 @@
 - Edit a comment for a stock
 - Delete a comment for a stock
 
-## 4. Direct Messaging via Private Server
+## 4. Watchlist
 
-- Users can create a direct message
-- Users can edit a direct message
-- Users can view a direct message
-- Users can delete a direct message
+- View all stocks currently on watchlist
+- Add stock to watchlist
+- Remove stock from watchlist
+
