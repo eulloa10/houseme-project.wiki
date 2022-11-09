@@ -86,40 +86,41 @@
 
 ### CREATE
 
-- As a logged in user, I would like to purchase shares of a stock
+- As a logged in user, I would like to add a comment to the comments sections of a stock page
 
 #### Acceptance Criteria: I should be able to...
 
 - Click a button to select a stock
-- Enter the quantity of shares I would like to purchase
+- Enter my comment in the comments section of that stock page
 
 ### READ
 
-- As a logged in user, I want to see all of my holdings
+- As a logged in user, I want to view all of the user comments for a given stock
 
 #### Acceptance Criteria: I should be able to...
 
-- View my account balance when I log in
-- Click on my account balance to see detailed information about my holdings
+- Click a button to select a stock
+- View all user comments when I navigate to the comments section for that stock
 
 ### UPDATE
 
-- As a logged in user, I want to update the number of shares I own
+- As a logged in user, I want to update a comment(s) left on a stock comments section
 
 #### Acceptance Criteria: I should be able to...
 
-- Click on one of my holdings
-- Add(Buy)/Delete(Sell) shares for that holding
+- Click on my comment
+- Edit the content of my comment
+- Save my changes
 
 
 ### DELETE
 
-- As a logged in user, I want to sell all shares of a specific holding
+- As a logged in user, I want to delete a comment I left on a stock comments section
 
 #### Acceptance Criteria: I should be able to...
 
-- Click on a specific holding
-- Click a button to sell all shares of that specific holding
+- Click on a comment I left
+- Click a button to delete that comment
 
 ## 4. Watchlist
 
