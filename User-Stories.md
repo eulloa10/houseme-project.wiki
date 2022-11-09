@@ -8,6 +8,7 @@
 
 - Click a button to select a stock
 - Enter the quantity of shares I would like to purchase
+- Click a button to process purchase transaction
 
 ### READ
 
@@ -26,6 +27,7 @@
 
 - Click on one of my holdings
 - Add(Buy)/Delete(Sell) shares for that holding
+- Click a button to process my transaction
 
 
 ### DELETE
@@ -41,40 +43,44 @@
 
 ### CREATE
 
-- As a logged in user, I would like to purchase shares of a stock
+- As a logged in user, I would like to add a payment source to my account
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button to select a stock
-- Enter the quantity of shares I would like to purchase
+- Navigate to my wallet
+- Click a button to add a payment source
+- Enter payment source information
+- Click a button to save my payment source information
 
 ### READ
 
-- As a logged in user, I want to see all of my holdings
+- As a logged in user, I want to see all of my payment sources
 
 #### Acceptance Criteria: I should be able to...
 
-- View my account balance when I log in
-- Click on my account balance to see detailed information about my holdings
+- Click my wallet and view all my payment sources
+- Click on an individual payment source and view more information
 
 ### UPDATE
 
-- As a logged in user, I want to update the number of shares I own
+- As a logged in user, I want to update the information for one of my payment sources
 
 #### Acceptance Criteria: I should be able to...
 
-- Click on one of my holdings
-- Add(Buy)/Delete(Sell) shares for that holding
+- Select a payment source in my wallet
+- Click a button to edit the information for my payment source
+- Click a button to save my changes to the payment source
 
 
 ### DELETE
 
-- As a logged in user, I want to sell all shares of a specific holding
+- As a logged in user, I want to delete a payment source
 
 #### Acceptance Criteria: I should be able to...
 
-- Click on a specific holding
-- Click a button to sell all shares of that specific holding
+- Select a payment source in my wallet
+- Click a button to delete my payment source
+
 
 ## 3. Stock Comments
 
@@ -153,14 +159,6 @@
 
 - Click on a specific holding
 - Click a button to sell all shares of that specific holding
-
-
-
-
-
-
-
-
 
 
 
