@@ -37,47 +37,45 @@
 - Click on one of my listings
 - Delete the listing so it is removed from the listing feed
 
-## 2. Wallet
+## 2. Tours
 
 ### CREATE
 
-- As a logged in user, I would like to add a payment source to my account
+- As a logged in user, I would like schedule a tour for a listing
 
 #### Acceptance Criteria: I should be able to...
 
-- Navigate to my wallet
-- Click a button to add a payment source
-- Enter payment source information
-- Click a button to save my payment source information
+- Navigate to the listings feed
+- Click on an individual listing
+- See tour availability
+- Schedule a time slot that is available
 
 ### READ
 
-- As a logged in user, I want to see all of my payment sources
+- As a logged in user, I want to see all of the tours I have scheduled
 
 #### Acceptance Criteria: I should be able to...
 
-- Click my wallet and view all my payment sources
-- Click on an individual payment source and view more information
+- Click on my account 
+- View all of the reservations I've scheduled 
 
 ### UPDATE
 
-- As a logged in user, I want to update the information for one of my payment sources
+- As a logged in user, I want to edit the scheduled time for a tour
 
 #### Acceptance Criteria: I should be able to...
 
-- Select a payment source in my wallet
-- Click a button to edit the information for my payment source
-- Click a button to save my changes to the payment source
-
+- Select an existing tour I have booked
+- Edit the time and date for the tour 
 
 ### DELETE
 
-- As a logged in user, I want to delete a payment source
+- As a logged in user, I want to cancel a scheduled tour
 
 #### Acceptance Criteria: I should be able to...
 
-- Select a payment source in my wallet
-- Click a button to delete my payment source
+- Select an existing tour I have booked
+- Cancel the tour
 
 
 ## 3. Stock Comments
