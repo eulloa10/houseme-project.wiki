@@ -126,40 +126,30 @@
 
 ### CREATE
 
-- As a logged in user, I would like to purchase shares of a stock
+- As a logged in user, I would like to add a stock to my watchlist
 
 #### Acceptance Criteria: I should be able to...
 
 - Click a button to select a stock
-- Enter the quantity of shares I would like to purchase
+- Click a button to add the selected stock to my watchlist
 
 ### READ
 
-- As a logged in user, I want to see all of my holdings
+- As a logged in user, I want to see all of the stocks on my watchlist
 
 #### Acceptance Criteria: I should be able to...
 
-- View my account balance when I log in
-- Click on my account balance to see detailed information about my holdings
+- Navigate to a watchlist page
+- View all stocks that are currently part of my watchlist
 
 ### UPDATE
 
-- As a logged in user, I want to update the number of shares I own
+- As a logged in user, I would like to remove a stock from my watchlist
 
 #### Acceptance Criteria: I should be able to...
 
-- Click on one of my holdings
-- Add(Buy)/Delete(Sell) shares for that holding
-
-
-### DELETE
-
-- As a logged in user, I want to sell all shares of a specific holding
-
-#### Acceptance Criteria: I should be able to...
-
-- Click on a specific holding
-- Click a button to sell all shares of that specific holding
+- Click a button to select a stock
+- Click a button to remove the selected stock to my watchlist
 
 
 
