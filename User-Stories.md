@@ -1,43 +1,41 @@
-## 1. Portfolio
+## 1. Listings
 
 ### CREATE
 
-- As a logged in user, I would like to purchase shares of a stock
+- As a logged in user, I would like to create a listing
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button to select a stock
-- Enter the quantity of shares I would like to purchase
-- Click a button to process purchase transaction
+- Click a button to add a listing
+- Enter information about the listing
 
 ### READ
 
-- As a logged in user, I want to see all of my holdings
+- As a logged in user, I want to view all listings
 
 #### Acceptance Criteria: I should be able to...
 
-- View my account balance when I log in
-- Click on my account balance to see detailed information about my holdings
+- View a feed of all listings 
+- Click on an individual listing to view additional information about the selected listing
 
 ### UPDATE
 
-- As a logged in user, I want to update the number of shares I own
+- As a logged in user, I want to edit a listing I created
 
 #### Acceptance Criteria: I should be able to...
 
-- Click on one of my holdings
-- Add(Buy)/Delete(Sell) shares for that holding
-- Click a button to process my transaction
+- Click on one of my listings
+- Edit information about my listing
 
 
 ### DELETE
 
-- As a logged in user, I want to sell all shares of a specific holding
+- As a logged in user, I want to be able to delete a listing I created 
 
 #### Acceptance Criteria: I should be able to...
 
-- Click on a specific holding
-- Click a button to sell all shares of that specific holding
+- Click on one of my listings
+- Delete the listing so it is removed from the listing feed
 
 ## 2. Wallet
 
