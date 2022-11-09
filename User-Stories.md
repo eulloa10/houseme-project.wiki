@@ -119,34 +119,35 @@
 - View all of my offers 
 - Delete an offer I placed
 
-## 4. Watchlist
+## 4. Favorites
 
 ### CREATE
 
-- As a logged in user, I would like to add a stock to my watchlist
+- As a logged in user, I would like to add a listing to my favorites
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button to select a stock
-- Click a button to add the selected stock to my watchlist
+- Select a listing from the listing feed
+- Click a button to add the selected listing to my favorites 
 
 ### READ
 
-- As a logged in user, I want to see all of the stocks on my watchlist
+- As a logged in user, I want view all of the listings I have favorited
 
 #### Acceptance Criteria: I should be able to...
 
-- Navigate to a watchlist page
-- View all stocks that are currently part of my watchlist
+- Click on my account
+- Click on my favorites
+- View all of my favorite listings
 
-### UPDATE
+### Update
 
-- As a logged in user, I would like to remove a stock from my watchlist
+- As a logged in user, I would like to remove a listing from my favorites
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button to select a stock
-- Click a button to remove the selected stock to my watchlist
+- Choose a listing from my list of favorites
+- Click a button to remove the selected listing from my favorites
 
 
 
