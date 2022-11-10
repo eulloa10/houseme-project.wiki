@@ -4,7 +4,6 @@
 * state: {
 >* session: {}
 >* allListings: {}
->* myListings: {}
 >* favorites: {}
 * }
 
@@ -12,9 +11,8 @@
 ## After Logging In
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
->* servers: { serverId : { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string } }
->* currentServer: {}
->* dmRooms: { dmRoomId: { dmRoomId:int, dmRoomMembers: [] }, { dmRoomId: { dmRoomId : int, dmRoomMembers : [] }, { dmRoomId : { dmRoomId : int, dmRoomMembers : [] } }
+>* allListings: { listingId : { listingId : int, address: string, city: string, state: string, zipCode: int, lat: float,  serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string } }
+>* favorites: { dmRoomId: { dmRoomId:int, dmRoomMembers: [] }, { dmRoomId: { dmRoomId : int, dmRoomMembers : [] }, { dmRoomId : { dmRoomId : int, dmRoomMembers : [] } }
 * }
 
 
