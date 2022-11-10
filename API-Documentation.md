@@ -24,19 +24,19 @@
 
 ### /me/tours
 
-- GET: Returns all current user's servers
-- POST: Creates a new server
+- GET: Returns all current user's tours
+- POST: Creates a new tour
 
 # OFFERS
 
 ### /me/offers
 
-- GET: Returns all current user's servers
-- POST: Creates a new server
+- GET: Returns all current user's offers
+- POST: Creates a new offer
 
 # FAVORITES
 
 ### /me/favorites
 
-- GET: Returns all current user's servers
-- POST: Creates a new server
+- GET: Returns all current user's favorites
+- POST: Creates a new favorite
