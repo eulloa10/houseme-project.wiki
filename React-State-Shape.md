@@ -10,9 +10,9 @@
 
 ## After Logging In
 * state: {
->* session: { userId : {userId: number, firstName: string}}
+>* session: { userId : {userId: number, firstName: string} }
 >* allListings: { listingId : { listingId : number, address: string, city: string, state: string, zipCode: number, lat: number, lng: number,  name: string, description: string, type: string, beds: number, baths: number, sqft: number, price: number, previewImage: string } }
->* favorites: { dmRoomId: { dmRoomId:int, dmRoomMembers: [] }, { dmRoomId: { dmRoomId : int, dmRoomMembers : [] }, { dmRoomId : { dmRoomId : int, dmRoomMembers : [] } }
+>* favorites: { listingId : { id: number, listingId: number, userId: number } }
 * }
 
 
