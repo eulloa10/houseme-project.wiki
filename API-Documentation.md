@@ -32,7 +32,7 @@
 - GET: Return all current user's tours
 - POST: Create a new tour
 
-### /me/tours/<int:id>
+### /me/tours/\<int:id\>
 - GET: Return a tour
 - PUT: Update a tour
 - DELETE: Delete a tour
@@ -44,7 +44,7 @@
 - GET: Return all current user offers
 - POST: Create a new offer
 
-### /me/offers/<int:id>
+### /me/offers/\<int:id\>
 - GET: Return an offer
 - PUT: Update an offer
 - DELETE: Delete an offer
@@ -56,6 +56,6 @@
 - GET: Return all current user favorite listings
 - POST: Creates a new favorite listing
 
-### /me/favorites/<int:id>
+### /me/favorites/\<int:id\>
 - GET: Return a favorite listing
 - DELETE: Delete a favorite listing
