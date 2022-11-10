@@ -19,7 +19,10 @@ My Listings
 My Tours
 ![Zillow Clone (6)](https://user-images.githubusercontent.com/36951879/201003221-6f132459-89e4-48ce-95ca-854d4b714582.png)
 
-Listing Page
+Individual Listing Page
 ![Zillow Clone (7)](https://user-images.githubusercontent.com/36951879/201003207-a105701b-30ec-4a33-87f3-221b853c7700.png)
+
+All Listings Page
+![Zillow Clone (8)](https://user-images.githubusercontent.com/36951879/201005489-22678afd-bd8d-4d15-98ce-e75db9345580.png)
 
 
