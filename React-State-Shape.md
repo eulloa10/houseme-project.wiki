@@ -18,7 +18,7 @@
 * }
 
 
-## Clicking On Listing
+## Clicking on Listing
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
@@ -30,7 +30,7 @@
 * }
 
 
-## Clicking on my favorites
+## Clicking on My Favorites
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
@@ -41,7 +41,7 @@
 >* images: { listingId : { id: number, listingId: number, url: string } }
 * }
 
-## Clicking on my tours
+## Clicking on My Tours
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
@@ -52,7 +52,7 @@
 >* images: { listingId : { id: number, listingId: number, url: string } }
 * }
 
-## Clicking on my listings
+## Clicking on My Listings
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
