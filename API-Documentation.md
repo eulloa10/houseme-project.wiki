@@ -13,7 +13,7 @@
 
 - POST: Creates a new user, logins in user, and returns current user's information
 
-### /me/servers
+### /me/listings
 
 - GET: Returns all current user's servers
 - POST: Creates a new server
