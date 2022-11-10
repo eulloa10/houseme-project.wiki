@@ -16,7 +16,7 @@
 * }
 
 
-## Clicking on a server
+## Clicking on listing
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
@@ -26,7 +26,27 @@
 * }
 
 
-## Clicking on a channel
+## Clicking on my favorites
+
+* state: {
+>* session: { user: {userId: int, username: string, profileImage: string}}
+>* servers: {serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string} }
+>* currentServer: { serverId: { serverId : int, serverName: string, serverImage : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
+>* dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
+>* messages: {channelId: int, channelMessages: [{messageId: int}]}
+* }
+
+## Clicking on my tours
+
+* state: {
+>* session: { user: {userId: int, username: string, profileImage: string}}
+>* servers: {serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string} }
+>* currentServer: { serverId: { serverId : int, serverName: string, serverImage : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
+>* dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
+>* messages: {channelId: int, channelMessages: [{messageId: int}]}
+* }
+
+## Clicking on my listings
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
