@@ -5,6 +5,7 @@
 >* session: {}
 >* allListings: {}
 >* favorites: {}
+>* images: {}
 * }
 
 
@@ -13,16 +14,19 @@
 >* session: { userId : {userId: number, firstName: string} }
 >* allListings: { listingId : { listingId : number, address: string, city: string, state: string, zipCode: number, lat: number, lng: number,  name: string, description: string, type: string, beds: number, baths: number, sqft: number, price: number, previewImage: string } }
 >* favorites: { listingId : { id: number, listingId: number, userId: number } }
+>* images: { listingId : { id: number, listingId: number, url: string } }
 * }
 
 
-## Clicking on listing
+## Clicking On Listing
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
->* servers: {serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string} }
->* currentServer: { serverId: { serverId : int, serverName: string, serverImage : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
->* dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
+>* listing: { listingId : { listingId : number, address: string, city: string, state: string, zipCode: number, lat: number, lng: number,  name: string, description: string, type: string, beds: number, baths: number, sqft: number, price: number, previewImage: string } }
+>* favorites: { listingId : { id: number, listingId: number, userId: number } }
+>* offers: { listingId : { id: number, listingId: number, offerAmount: number } }
+>* tours: { listingId : { id: number, listingId: number, userId: number, startDate: string, endDate: string } }
+>* images: { listingId : { id: number, listingId: number, url: string } }
 * }
 
 
@@ -30,28 +34,31 @@
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
->* servers: {serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string} }
->* currentServer: { serverId: { serverId : int, serverName: string, serverImage : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
->* dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
->* messages: {channelId: int, channelMessages: [{messageId: int}]}
+>* listing: { listingId : { listingId : number, address: string, city: string, state: string, zipCode: number, lat: number, lng: number,  name: string, description: string, type: string, beds: number, baths: number, sqft: number, price: number, previewImage: string } }
+>* favorites: { listingId : { id: number, listingId: number, userId: number } }
+>* offers: { listingId : { id: number, listingId: number, offerAmount: number } }
+>* tours: { listingId : { id: number, listingId: number, userId: number, startDate: string, endDate: string } }
+>* images: { listingId : { id: number, listingId: number, url: string } }
 * }
 
 ## Clicking on my tours
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
->* servers: {serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string} }
->* currentServer: { serverId: { serverId : int, serverName: string, serverImage : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
->* dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
->* messages: {channelId: int, channelMessages: [{messageId: int}]}
+>* listing: { listingId : { listingId : number, address: string, city: string, state: string, zipCode: number, lat: number, lng: number,  name: string, description: string, type: string, beds: number, baths: number, sqft: number, price: number, previewImage: string } }
+>* favorites: { listingId : { id: number, listingId: number, userId: number } }
+>* offers: { listingId : { id: number, listingId: number, offerAmount: number } }
+>* tours: { listingId : { id: number, listingId: number, userId: number, startDate: string, endDate: string } }
+>* images: { listingId : { id: number, listingId: number, url: string } }
 * }
 
 ## Clicking on my listings
 
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
->* servers: {serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string} }
->* currentServer: { serverId: { serverId : int, serverName: string, serverImage : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
->* dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
->* messages: {channelId: int, channelMessages: [{messageId: int}]}
+>* listing: { listingId : { listingId : number, address: string, city: string, state: string, zipCode: number, lat: number, lng: number,  name: string, description: string, type: string, beds: number, baths: number, sqft: number, price: number, previewImage: string } }
+>* favorites: { listingId : { id: number, listingId: number, userId: number } }
+>* offers: { listingId : { id: number, listingId: number, offerAmount: number } }
+>* tours: { listingId : { id: number, listingId: number, userId: number, startDate: string, endDate: string } }
+>* images: { listingId : { id: number, listingId: number, url: string } }
 * }
