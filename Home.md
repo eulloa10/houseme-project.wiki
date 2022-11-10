@@ -1,1 +1,1 @@
-Welcome to the paper-hands-project wiki!
+Welcome to the houseme-project wiki!
