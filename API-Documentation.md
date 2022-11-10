@@ -20,7 +20,7 @@
 - GET: Return all current user listings
 - POST: Create a new listing 
 
-### /me/listings/<int:id>
+### /me/listings/\<int:id\>
 - GET: Return a listing
 - PUT: Update a listing
 - DELETE: Delete a listing
