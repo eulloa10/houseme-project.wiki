@@ -3,9 +3,9 @@
 ## Home Page, non logged in user
 * state: {
 >* session: {}
->* servers: {}
->* currentServer: {}
->* dmRooms: {}
+>* allListings: {}
+>* myListings: {}
+>* favorites: {}
 * }
 
 
