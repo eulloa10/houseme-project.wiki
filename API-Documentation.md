@@ -17,11 +17,26 @@
 
 ### /me/listings
 
-- GET: Returns all current user's servers
-- POST: Creates a new server
+- GET: Returns all current user's listings
+- POST: Creates a new listing 
 
 # TOURS
 
+### /me/tours
+
+- GET: Returns all current user's servers
+- POST: Creates a new server
+
 # OFFERS
 
+### /me/offers
+
+- GET: Returns all current user's servers
+- POST: Creates a new server
+
 # FAVORITES
+
+### /me/favorites
+
+- GET: Returns all current user's servers
+- POST: Creates a new server
