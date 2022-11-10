@@ -17,26 +17,45 @@
 
 ### /me/listings
 
-- GET: Returns all current user's listings
-- POST: Creates a new listing 
+- GET: Return all current user listings
+- POST: Create a new listing 
+
+### /me/listings/<int:id>
+- GET: Return a listing
+- PUT: Update a listing
+- DELETE: Delete a listing
 
 # TOURS
 
 ### /me/tours
 
-- GET: Returns all current user's tours
-- POST: Creates a new tour
+- GET: Return all current user's tours
+- POST: Create a new tour
+
+### /me/tours/<int:id>
+- GET: Return a tour
+- PUT: Update a tour
+- DELETE: Delete a tour
 
 # OFFERS
 
 ### /me/offers
 
-- GET: Returns all current user's offers
-- POST: Creates a new offer
+- GET: Return all current user offers
+- POST: Create a new offer
+
+### /me/offers/<int:id>
+- GET: Return an offer
+- PUT: Update an offer
+- DELETE: Delete an offer
 
 # FAVORITES
 
 ### /me/favorites
 
-- GET: Returns all current user's favorites
-- POST: Creates a new favorite
+- GET: Return all current user favorite listings
+- POST: Creates a new favorite listing
+
+### /me/favorites/<int:id>
+- GET: Return a favorite listing
+- DELETE: Delete a favorite listing
