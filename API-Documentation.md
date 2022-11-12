@@ -56,6 +56,7 @@
 - GET: Return all current user favorite listings
 
 ### /me/favorites/\<int:listing_id\>
+- POST: Creates a new favorite listing
 
 ### /me/favorites/\<int:favorite_id\>
 - GET: Return a favorite listing
