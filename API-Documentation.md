@@ -29,12 +29,16 @@
 
 # TOURS
 
-### /me/tours
+### /tours
+- GET: Return all tours
 
+### /me/tours
 - GET: Return all current user's tours
+
+### /listings/\<int:listing_id\>/tours
 - POST: Create a new tour
 
-### /me/tours/\<int:tour_id\>
+### /tours/\<int:tour_id\>
 - GET: Return a tour
 - PUT: Update a tour
 - DELETE: Delete a tour
