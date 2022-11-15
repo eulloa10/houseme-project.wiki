@@ -82,7 +82,7 @@
 - GET: Return all current user images
 
 ### /listings/\<int:listing_id\>/images
-- POST: Creates a new favorite listing
+- POST: Creates a new listing image
 
 ### /images/\<int:image_id\>
 - GET: Return an image
