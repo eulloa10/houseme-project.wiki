@@ -56,13 +56,15 @@
 
 # FAVORITES
 
-### /me/favorites
+### /favorites
+- GET: Return all favorites
 
+### /me/favorites
 - GET: Return all current user favorite listings
 
-### /me/favorites/\<int:listing_id\>
+### /listings/\<int:listing_id\>/favorites
 - POST: Creates a new favorite listing
 
-### /me/favorites/\<int:favorite_id\>
+### /favorites/\<int:favorite_id\>
 - GET: Return a favorite listing
 - DELETE: Delete a favorite listing
