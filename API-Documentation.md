@@ -65,6 +65,6 @@
 ### /listings/\<int:listing_id\>/favorites
 - POST: Creates a new favorite listing
 
-### /favorites/\<int:favorite_id\>
+### /me/favorites/\<int:favorite_id\>
 - GET: Return a favorite listing
 - DELETE: Delete a favorite listing
