@@ -15,15 +15,22 @@
 
 # LISTINGS
 
+### /listings
+- GET: Return all listings 
+- POST: Create a new listing
+
 ### /me/listings
+- GET: Return all current user listings 
 
-- GET: Return all current user listings
-- POST: Create a new listing 
-
-### /me/listings/\<int:listing_id\>
+### /listings/\<int:listing_id\>
 - GET: Return a listing
 - PUT: Update a listing
 - DELETE: Delete a listing
+
+
+
+
+
 
 # TOURS
 
