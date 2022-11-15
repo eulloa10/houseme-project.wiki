@@ -41,11 +41,13 @@
 
 # OFFERS
 
+### /offers
+- GET: Return all offers
+
 ### /me/offers
 - GET: Return all current user offers
 
-### /offers
-- GET: Return all offers
+### /listings/\<int:listing_id\>/offers
 - POST: Create a new offer
 
 ### /offers/\<int:offer_id\>
