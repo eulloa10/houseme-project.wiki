@@ -27,11 +27,6 @@
 - PUT: Update a listing
 - DELETE: Delete a listing
 
-
-
-
-
-
 # TOURS
 
 ### /me/tours
@@ -48,9 +43,11 @@
 
 ### /offers
 - GET: Return all offers
+
+### /listings/\<int:listing_id\>/offers
 - POST: Create a new offer
 
-### /offers/<int:offer_id>
+### /offers/\<int:offer_id\>
 - PUT: Update an offer
 - DELETE: Delete an offer
 
