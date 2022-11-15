@@ -41,6 +41,9 @@
 
 # OFFERS
 
+### /me/offers
+- GET: Return all current user offers
+
 ### /offers
 - GET: Return all offers
 - POST: Create a new offer
@@ -48,9 +51,6 @@
 ### /offers/\<int:offer_id\>
 - PUT: Update an offer
 - DELETE: Delete an offer
-
-### /me/offers
-- GET: Return all current user offers
 
 # FAVORITES
 
