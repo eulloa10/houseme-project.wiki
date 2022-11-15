@@ -72,3 +72,18 @@
 ### /me/favorites/\<int:favorite_id\>
 - GET: Return a favorite listing
 - DELETE: Delete a favorite listing
+
+# IMAGES
+
+### /images
+- GET: Return all images
+
+### /me/images
+- GET: Return all current user images
+
+### /listings/\<int:listing_id\>/images
+- POST: Creates a new favorite listing
+
+### /images/\<int:image_id\>
+- GET: Return an image
+- DELETE: Delete an image
